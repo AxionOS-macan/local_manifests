@@ -62,6 +62,11 @@
            remote="ax"
            revision="lineage-23.2" />
 
+  <project path="vendor/oneplus/ir"
+           name="proprietary_vendor_oneplus_ir"
+           remote="ax"
+           revision="16" />
+
   <!-- OnePlus hardware -->
   <project path="hardware/oplus"
            name="android_hardware_oplus"
