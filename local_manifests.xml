@@ -73,6 +73,12 @@
            remote="ax"
            revision="16" />
 
+  <!-- ViPER4Android -->
+  <project path="packages/apps/ViPER4AndroidFX"
+           name="android_packages_apps_ViPER4AndroidFX"
+           remote="ax"
+           revision="16" />
+
   <!-- OnePlus hardware -->
   <project path="hardware/oplus"
            name="android_hardware_oplus"
