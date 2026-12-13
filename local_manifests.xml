@@ -67,6 +67,12 @@
            remote="ax"
            revision="16" />
 
+  <!-- Dolby -->
+  <project path="vendor/sony/dolby"
+           name="proprietary_vendor_sony_dolby"
+           remote="ax"
+           revision="16" />
+
   <!-- OnePlus hardware -->
   <project path="hardware/oplus"
            name="android_hardware_oplus"
